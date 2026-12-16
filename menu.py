@@ -27,8 +27,8 @@ if not BOT_TOKEN:
 # name — текст на кнопке
 # url  — ссылка, куда ведёт кнопка (https://t.me/...)
 LINKS = [
-    {"name": "Guys | информационный", "url": "https://t.me/+XMh0ct0iHT8yZmYy"},
-    {"name": "Prime guys", "url": "https://t.me/+jysyP9Nb8EA5YWJl"},
+    {"name": "Prime guys", "url": "https://t.me/+R96X_DmE8VdkMGIy"},
+    {"name": "Guys | информационный", "url": "https://t.me/+6MgTLdltH08xOTJi"},
     {"name": "Автогарант", "url": "https://t.me/guysrobot"},
     # Добавляйте новые строки по образцу выше
 ]
