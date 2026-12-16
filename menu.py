@@ -29,8 +29,8 @@ if not BOT_TOKEN:
 LINKS = [
     {"name": "Prime guys", "url": "https://t.me/+R96X_DmE8VdkMGIy"},
     {"name": "Guys | информационный", "url": "https://t.me/+6MgTLdltH08xOTJi"},
-    {"name": "Резерв 1", "url": "https://t.me/+4yih6KtdvAUyMGJl"}
-    {"name": "Резерв 2", "url": "https://t.me/+87sNV9HHlrcwYmY1"}
+    {"name": "Резерв 1", "url": "https://t.me/+4yih6KtdvAUyMGJl"},
+    {"name": "Резерв 2", "url": "https://t.me/+87sNV9HHlrcwYmY1"},
     {"name": "Автогарант", "url": "https://t.me/guysrobot"},
     # Добавляйте новые строки по образцу выше
 ]
